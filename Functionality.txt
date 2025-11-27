@@ -1,0 +1,1 @@
+User makes a video of himself while doing a workout, then the ai will detect its form and posture and then it will give suggestions accordingly
